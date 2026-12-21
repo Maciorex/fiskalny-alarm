@@ -208,6 +208,14 @@ export const sources = [
     "date": "2026-01-17",
     "url": "https://oko.press/mentzen-dlug-grecja-debunking",
     "type": "Analiza krytyczna analogii — nie źródło sejmowego cytatu"
+  },
+  {
+    "id": "jankowiak-2026",
+    "title": "Jankowiak: likwidacja 13. i 14. emerytury i koniec przywilejów. Bez tego czeka nas grecki scenariusz",
+    "publisher": "Rzeczpospolita",
+    "date": "2026-12-21",
+    "url": "https://www.rp.pl/gospodarka/art45665801-jankowiak-likwidacja-13-i-14-emerytury-i-koniec-przywilejow-bez-tego-czeka-nas-grecki-scenariusz",
+    "type": "Omówienie rozmowy Janusza Jankowiaka z „Gazetą Wyborczą”"
   }
 ];
 export const motifs = [
@@ -660,5 +668,43 @@ export const motifs = [
     "source": "mentzen-2023",
     "context": "Mentzen wiąże grecki kryzys z konkurencją na świadczenia. Analiza OKO.press kwestionuje wystarczalność takiego wyjaśnienia i porównania z Polską.",
     "analysis": "mentzen-kontrapunkt"
+  },
+  {
+    "id": "jankowiak-klif",
+    "title": "Klif fiskalny",
+    "author": "Jankowiak",
+    "source": "jankowiak-2026",
+    "context": "Według relacji „Rzeczpospolitej” Jankowiak przewiduje, że na przełomie 2028 i 2029 r. Polska straci możliwość dalszego zwiększania długu i deficytu. Taką granicę artykuł nazywa klifem fiskalnym."
+  },
+  {
+    "id": "jankowiak-kpo",
+    "title": "KPO na talerzu",
+    "author": "Jankowiak",
+    "source": "jankowiak-2026",
+    "context": "Jankowiak mówi o wygasaniu impulsu, jaki gospodarce dały środki z Krajowego Planu Odbudowy. W jego opisie po tej uczcie nic już nie zostało.",
+    "quote": "Zużyto, zjedzono, przeżuto. Koniec"
+  },
+  {
+    "id": "jankowiak-jablko",
+    "title": "Obite jabłko",
+    "author": "Jankowiak",
+    "source": "jankowiak-2026",
+    "context": "Tak Jankowiak opisuje głowę ministra finansów. Mówi o niewielkiej swobodzie przy układaniu budżetu na 2027 r. i o funduszach poza budżetem.",
+    "quote": "Głowa ministra finansów zaczyna przypominać obite jabłko"
+  },
+  {
+    "id": "jankowiak-grecja",
+    "title": "Grecja i Hiszpania na ostatnią chwilę",
+    "author": "Jankowiak",
+    "source": "jankowiak-2026",
+    "context": "Jankowiak przywołuje Grecję i Hiszpanię, gdy ostrzega przed ryzykiem recesji przy wymuszonych cięciach. Grecki scenariusz to skrót z nagłówka „Rzeczpospolitej”."
+  },
+  {
+    "id": "jankowiak-optymista",
+    "title": "Optymista fiskalny",
+    "author": "Jankowiak",
+    "source": "jankowiak-2026",
+    "context": "Na koniec rozmowy o możliwych oszczędnościach i szansach na porozumienie partii Jankowiak podaje własną definicję optymisty.",
+    "quote": "Optymista to jest ktoś, kto mówi, że zawsze może być gorzej"
   }
 ];

@@ -10,23 +10,23 @@ const archive=node('div');
 const toolbar=node('div','archive-toolbar');
 const search=node('input');search.type='search';search.placeholder='Szukaj metafory, np. Grecja, garb, sepsa…';search.setAttribute('aria-label','Szukaj w archiwum metafor');
 const author=node('select');author.setAttribute('aria-label','Filtruj według autora');
-for(const [value,label] of [['all','Wszyscy autorzy'],['Balcerowicz','Leszek Balcerowicz'],['Dudek','Sławomir Dudek'],['Mentzen','Sławomir Mentzen'],['Inni','Inni autorzy']]){const opt=node('option','',label);opt.value=value;author.append(opt);}
+for(const [value,label] of [['all','Wszyscy autorzy'],['Balcerowicz','Leszek Balcerowicz'],['Dudek','Sławomir Dudek'],['Mentzen','Sławomir Mentzen'],['Jankowiak','Janusz Jankowiak'],['Inni','Inni autorzy']]){const opt=node('option','',label);opt.value=value;author.append(opt);}
 toolbar.append(search,author);const archiveCount=node('p','archive-count');archiveCount.setAttribute('role','status');
 const grid=node('div','archive-grid');archive.append(toolbar,archiveCount,grid);
 const method=node('div','method');method.append(node('h2','','Co jest prawdziwe, a co wymyślone?'));
 for(const text of [
-  'Generator składa '+bodies.length+' autorskich scenek z wstępami i puentami: '+(bodies.length*intros.reduce((sum,list,i)=>sum+list.length*endings[i].length,0)).toLocaleString('pl-PL')+' możliwych kombinacji. Wszystkie są satyrą. Nazwiska pojawiają się wyłącznie przy udokumentowanych inspiracjach.',
-  'Archiwum obejmuje '+motifs.length+' motywów i analogii. Research zawiera '+sources.length+' publikacji z lat 2003–2026, w tym analizę krytyczną wskazaną osobno na karcie. Kilka motywów to rozwinięcia jednej wypowiedzi lub odrębne użycia podobnego obrazu przez różnych autorów. Cytaty oznaczono osobno; pozostałe opisy są omówieniami. Research zamknięto 9 października 2026. Datę pokazujemy tam, gdzie udało się ją potwierdzić w źródle.',
+  'Każdą z '+bodies.length+' autorskich scenek łączymy ze wstępem i puentą. Łączna liczba kombinacji wynosi '+(bodies.length*intros.reduce((sum,list,i)=>sum+list.length*endings[i].length,0)).toLocaleString('pl-PL')+'. Wszystkie są satyrą. Nazwiska pojawiają się wyłącznie przy udokumentowanych inspiracjach.',
+  'Archiwum obejmuje '+motifs.length+' motywów i analogii. Research zawiera '+sources.length+' publikacji z lat 2003–2026, w tym analizę krytyczną wskazaną osobno na karcie. Kilka motywów to rozwinięcia jednej wypowiedzi lub odrębne użycia podobnego obrazu przez różnych autorów. Cytaty oznaczono osobno; pozostałe opisy są omówieniami. Archiwum uzupełniono 21 grudnia 2026. Datę pokazujemy tam, gdzie udało się ją potwierdzić w źródle.',
   'Dramatyczna metafora nie dowodzi trafności prognozy. Dudek w rozmowach wskazuje także mocniejsze fundamenty Polski i brak kryzysu „tu i teraz”. Balcerowicz w Radiu ZET 6 października 2026 nie potwierdza katastrofy rozumianej jako całkowite załamanie.',
   'Ważne autorstwo: kulę u nogi w debacie o OFE przywołał Rostowski. Balcerowicz przypisuje rękę w cudzej kieszeni Erhardowi. Pociąg zadłużenia w materiale DGP jest parafrazą redakcji. Dudek użył transatlantyku; Mentzen 8 października 2026 mówił dosłownie o Titanicu. Generatorowe żarty pozostają naszymi tekstami.',
-  'Mentzen: wystąpienia z 2023 i 2025 roku sprawdzono w urzędowych stenogramach. Tekst z 8 października 2026 pochodzi z transkrypcji opublikowanej przez Konfederację. Udokumentowanie metafory nie potwierdza wyliczeń ani zarzutów mówcy. Teza „bankructwo albo likwidacja socjalu” jest jego politycznym zawężeniem wyboru, nie dowodem braku innych wariantów. Analiza OKO.press wskazuje ograniczenia analogii greckiej; odnosi się do wywiadu ze stycznia 2026, nie do wczorajszego wystąpienia.'
+  'Mentzen: wystąpienia z 2023 i 2025 roku sprawdzono w urzędowych stenogramach. Tekst z 8 października 2026 pochodzi z transkrypcji opublikowanej przez Konfederację. Udokumentowanie metafory nie potwierdza wyliczeń ani zarzutów mówcy. Teza „bankructwo albo likwidacja socjalu” jest jego politycznym zawężeniem wyboru, nie dowodem braku innych wariantów. Analiza OKO.press wskazuje ograniczenia analogii greckiej; dotyczy wywiadu ze stycznia 2026.'
 ])method.append(node('p','',text));
 archive.append(method);$('archive-content').append(archive);
-function authorName(m){if(m.author==='Balcerowicz')return 'Leszek Balcerowicz';if(m.author==='Dudek')return 'dr Sławomir Dudek';if(m.author==='Mentzen')return 'Sławomir Mentzen';return m.source==='kula'?'Jacek Rostowski':'Mateusz Morawiecki';}
+function authorName(m){if(m.author==='Balcerowicz')return 'Leszek Balcerowicz';if(m.author==='Dudek')return 'dr Sławomir Dudek';if(m.author==='Mentzen')return 'Sławomir Mentzen';if(m.author==='Jankowiak')return 'Janusz Jankowiak';return m.source==='kula'?'Jacek Rostowski':'Mateusz Morawiecki';}
 function renderArchive(){
   const term=search.value.trim().toLocaleLowerCase('pl');
-  const items=motifs.filter(m=>(author.value==='all'||m.author===author.value)&&[m.title,m.context,authorName(m),sourceById.get(m.source).publisher].join(' ').toLocaleLowerCase('pl').includes(term));
-  grid.replaceChildren();archiveCount.textContent=items.length+' / '+motifs.length+' motywów · '+new Set(items.map(x=>x.source)).size+' publikacji';
+  const items=motifs.filter(m=>(author.value==='all'||m.author===author.value)&&[m.title,m.quote,m.context,authorName(m),sourceById.get(m.source).publisher].join(' ').toLocaleLowerCase('pl').includes(term));
+  grid.replaceChildren();archiveCount.textContent=items.length+' / '+motifs.length+' motywów · '+new Set(items.map(x=>x.source)).size+' / '+new Set(motifs.map(x=>x.source)).size+' publikacji';
   for(const m of items){
     const s=sourceById.get(m.source);const card=node('article','source-card');card.id='motif-'+m.id;
     const meta=node('div','card-meta');meta.append(node('span','',m.quote?'KRÓTKI CYTAT':'MOTYW / OMÓWIENIE'),node('span','',s.date?s.date.slice(0,4):'DATA NIEUSTALONA'));

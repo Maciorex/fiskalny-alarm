@@ -1,12 +1,12 @@
 # Research: język katastrofy fiskalnej
 
-Stan na 9 października 2026. Celem jest udokumentowanie retorycznych obrazów, a nie ocena bieżącej polityki fiskalnej ani prognoza kryzysu.
+Stan na 21 grudnia 2026. Celem jest udokumentowanie retorycznych obrazów, a nie ocena bieżącej polityki fiskalnej ani prognoza kryzysu.
 
 ## Metoda i zakres
 
 Przeszukano prasę ekonomiczną, transkrypcje radiowe, teksty FOR i IFP oraz relacje SGH. Weryfikacja obejmowała rozpoznanie rzeczywistego mówcy, odczyt kontekstu i sprawdzenie daty w publikacji. Same wyniki wyszukiwania, komentarze czytelników i nagłówki bez potwierdzającej treści nie wystarczały do przypisania cytatu.
 
-Korpus: **26 publikacji, 61 motywów i analogii** (25 źródeł motywów i jedna dodatkowa analiza krytyczna), obejmujące lata 2003–2026. To katalog użytecznych inspiracji, nie kompletny korpus wszystkich wystąpień. Rozwinięcia jednej analogii (np. samochód: opony, poduszki, warunki jazdy) są osobnymi motywami do generatora, a nie niezależnymi ostrzeżeniami. Powtórzenie metafory u innego autora ma osobną kartę z autorstwem; nie oznacza niezależnego zjawiska ani dowodu trafności prognozy.
+Korpus: **27 publikacji, 66 motywów i analogii** (26 źródeł motywów i jedna dodatkowa analiza krytyczna), obejmujące lata 2003–2026. To katalog użytecznych inspiracji, nie kompletny korpus wszystkich wystąpień. Rozwinięcia jednej analogii (np. samochód: opony, poduszki, warunki jazdy) są osobnymi motywami do generatora, a nie niezależnymi ostrzeżeniami. Powtórzenie metafory u innego autora ma osobną kartę z autorstwem; nie oznacza niezależnego zjawiska ani dowodu trafności prognozy.
 
 Dokładne krótkie cytaty w aplikacji oznaczono etykietą „KRÓTKI CYTAT”. Pozostałe karty to nasze omówienia. Daty nieustalone pozostawiono puste; nie zastąpiono ich zgadywanym rokiem. Przy Polskim Radiu z lutego 2012 podano widoczną datę aktualizacji.
 
@@ -174,7 +174,7 @@ Motywy: Lawina kosztów obsługi długu.
 
 ## Warstwa autorska
 
-85 scenek napisano od początku dla tego projektu. Wstępy i puenty tworzą trzy tony: spokojny niepokój, rozmowa telewizyjna, pełna apokalipsa. Hasła nie są stylizowane na autoryzowane wypowiedzi konkretnych osób, nie zawierają ich podpisów i nie mają statusu cytatu. Każde skopiowanie dodaje wyjaśnienie, że tekst jest wymyślony.
+92 scenki napisano od początku dla tego projektu. Wstępy i puenty tworzą trzy tony: spokojny niepokój, rozmowa telewizyjna, pełna apokalipsa. Hasła nie są stylizowane na autoryzowane wypowiedzi konkretnych osób, nie zawierają ich podpisów i nie mają statusu cytatu. Każde skopiowanie dodaje wyjaśnienie, że tekst jest wymyślony.
 
 Projekt korzysta wyłącznie z danych przygotowanych w researchu. Nie używa modelu ani płatnego API w czasie działania. Rozszerzenie katalogu wymaga świadomej edycji źródeł i ponownej publikacji.
 
@@ -205,3 +205,11 @@ Motywy: płaskoziemstwo, młotek i palec, spirala, jazda po bandzie, grecka ści
 [Adam Suraj: analiza analogii greckiej](https://oko.press/mentzen-dlug-grecja-debunking).
 
 Tekst polemizuje z wywiadem Mentzena u Żurnalisty, nie z sejmowym wystąpieniem z października. Wskazuje znaczenie dochodów, wiarygodności statystyk i waluty oraz ograniczenia wyjaśnienia kryzysu samymi świadczeniami. W aplikacji ma osobny link jako analiza, nie źródło cytatu ani karta wypowiedzi Mentzena. Nie wykonano pełnego audytu jego wszystkich danych liczbowych.
+
+## Janusz Jankowiak — 21 grudnia 2026
+
+[Wpis Huberta Stojanowskiego](https://x.com/HStojanowski/status/2134938805031584188) zwrócił uwagę na klif fiskalny. Źródłem pięciu kart jest [omówienie rozmowy Jankowiaka z „Gazetą Wyborczą” w „Rzeczpospolitej”](https://www.rp.pl/gospodarka/art45665801-jankowiak-likwidacja-13-i-14-emerytury-i-koniec-przywilejow-bez-tego-czeka-nas-grecki-scenariusz).
+
+Klif fiskalny na przełomie 2028 i 2029 r. to prognoza opisana przez redakcję. Zachowujemy osobno wcześniejszy klif zadłużenia Dudka. W tekście Jankowiak przywołuje zarówno Grecję, jak i Hiszpanię w kontekście wymuszonych cięć. Obie karty są omówieniami.
+
+Trzy cytaty dotyczą wygasania impulsu z KPO, ograniczonego pola manewru ministra finansów i definicji optymisty. Siedem scenek w generatorze to autorskie żarty.
