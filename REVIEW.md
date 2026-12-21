@@ -58,3 +58,7 @@ Dodano instrukcję współpracy i CODEOWNERS wskazujące Maciorex. Zmiany pozost
 Dodano pięć kart i siedem scenek. W Node 22 test projektu przeszedł 4200 losowań. Dodatkowo sprawdzono wszystkie 17 664 kombinacje pod kątem unikalności i powiązania nowych scenek z kartami. Pliki HTML w `docs` i `dist` są identyczne.
 
 W lokalnym podglądzie w Brave filtr Janusza Jankowiaka pokazał pięć kart. Wyszukanie „przeżuto” zawęziło wyniki do jednej karty z odnośnikiem do „Rzeczpospolitej”. Z wylosowanej scenki z tarasem widokowym można przejść do karty „Klif fiskalny”. Archiwum zachowuje też osobną kartę „Klif zadłużenia” Dudka.
+
+## Grudniowa debata budżetowa — 21 grudnia 2026
+
+Po dodaniu pięciu motywów i ośmiu scenek generator ma 100 scenek. Test 4200 losowań w Node 22 przeszedł. Osobno sprawdzono 19 200 unikalnych kombinacji i połączenia ośmiu nowych scenek z kartami. Test katalogu wymaga teraz podania mówcy dla każdej karty w grupie „Inni”. Oba pliki HTML są identyczne.

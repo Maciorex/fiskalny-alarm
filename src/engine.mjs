@@ -642,6 +642,62 @@ export const bodies = [
     "diagnosis": "Budżetologia stosowana",
     "text": "Pesymista twierdzi, że gorzej już być nie może. Optymista z ministerstwa otwiera załącznik nr 2.",
     "motif": "jankowiak-optymista"
+  },
+  {
+    "id": "b93",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "W budżetowej ruletce minister postawił wszystko na wzrost. Wypadło zero. Rzecznik podkreśla, że wynik jest nieujemny.",
+    "motif": "ruletka"
+  },
+  {
+    "id": "b94",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "Kryzys miał wybuchnąć dopiero w przyszłym kwartale. To pierwsza od lat inwestycja publiczna oddana przed terminem.",
+    "motif": "plan-kryzysu"
+  },
+  {
+    "id": "b95",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "Poprosiłem o rachunek za ostatnią kadencję. Kelner powiedział, że to nie jego stolik. Obsługuje go już trzeci rząd.",
+    "motif": "kelner"
+  },
+  {
+    "id": "b96",
+    "theme": "medycyna",
+    "diagnosis": "Oddział intensywnej ekonomii",
+    "text": "Bankructwo zajrzało nam w oczy. Okulista pyta, czy teraz widać lepiej, czy po zmianie metodologii.",
+    "motif": "bankructwo-oczy"
+  },
+  {
+    "id": "b97",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "Bankructwo zajrzało nam w oczy. Telefon się odblokował.",
+    "motif": "bankructwo-oczy"
+  },
+  {
+    "id": "b98",
+    "theme": "transport",
+    "diagnosis": "Motoryzacja i transport",
+    "text": "Pociąg do drugiej Grecji pojedzie dziś przez Bukareszt. Prosimy nie wysiadać w trakcie zaciskania pasa.",
+    "motif": "rumunia"
+  },
+  {
+    "id": "b99",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "W scenariuszu rumuńskim pas zaciska się po wyborach. Przed wyborami dorabia się w nim dwie dziurki.",
+    "motif": "rumunia"
+  },
+  {
+    "id": "b100",
+    "theme": "grecja",
+    "diagnosis": "Scenariusz grecki",
+    "text": "Odwołano drugą Grecję. Pasażerom przysługuje lot do Bukaresztu albo zwrot pieniędzy w obligacjach.",
+    "motif": "rumunia"
   }
 ];
 export const intros = [

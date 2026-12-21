@@ -216,6 +216,22 @@ export const sources = [
     "date": "2026-12-21",
     "url": "https://www.rp.pl/gospodarka/art45665801-jankowiak-likwidacja-13-i-14-emerytury-i-koniec-przywilejow-bez-tego-czeka-nas-grecki-scenariusz",
     "type": "Omówienie rozmowy Janusza Jankowiaka z „Gazetą Wyborczą”"
+  },
+  {
+    "id": "senat-2026-12",
+    "title": "71. posiedzenie Senatu RP XI kadencji, dzień pierwszy — debata nad budżetem na 2027 r.",
+    "publisher": "Senat RP",
+    "date": "2026-12-16",
+    "url": "https://www.senat.gov.pl/prace/posiedzenia/przebieg,673,1.html",
+    "type": "Stenogram posiedzenia Senatu"
+  },
+  {
+    "id": "fitch-rumunia",
+    "title": "Dziura w budżecie mniejsza niż w planie, ale agencje biją na alarm. Polsce grozi „scenariusz rumuński”?",
+    "publisher": "Next.Gazeta.pl",
+    "date": "2026-12-17",
+    "url": "https://next.gazeta.pl/next/7,151003,33185222,dziura-w-budzecie-mniejsza-niz-w-planie-ale-agencje-bija-na.html",
+    "type": "Relacja z debaty Europejskiego Kongresu Gospodarczego"
   }
 ];
 export const motifs = [
@@ -541,6 +557,7 @@ export const motifs = [
     "id": "bomba-rozbrojona",
     "title": "Tykająca, ale rozbrojona bomba",
     "author": "Inni",
+    "speaker": "Mateusz Morawiecki",
     "source": "bomba",
     "context": "Mateusz Morawiecki opisywał tak wysokie zadłużenie części krajów Europy. W tym materiale jednocześnie zapewniał o kontroli nad polskim długiem.",
     "quote": "tykająca, choć rozbrojona obecnie bomba"
@@ -549,6 +566,7 @@ export const motifs = [
     "id": "kula-noga",
     "title": "Kula u nogi",
     "author": "Inni",
+    "speaker": "Jacek Rostowski",
     "source": "kula",
     "context": "W debacie o OFE tego obrazu użył Jacek Rostowski. Sam fakt obecności Balcerowicza w rozmowie nie czyni go autorem.",
     "quote": "ciąży jak kula u nogi"
@@ -706,5 +724,49 @@ export const motifs = [
     "source": "jankowiak-2026",
     "context": "Na koniec rozmowy o możliwych oszczędnościach i szansach na porozumienie partii Jankowiak podaje własną definicję optymisty.",
     "quote": "Optymista to jest ktoś, kto mówi, że zawsze może być gorzej"
+  },
+  {
+    "id": "ruletka",
+    "title": "Budżetowa ruletka",
+    "author": "Inni",
+    "speaker": "Grzegorz Bierecki",
+    "source": "senat-2026-12",
+    "context": "Zdaniem senatora tylko jeden z rozważanych wariantów pozwoliłby w 2027 r. uniknąć przekroczenia progu zadłużenia. Porównał ten zakład do postawienia wszystkiego na jeden numer.",
+    "quote": "ten jeden slot w tej ruletce"
+  },
+  {
+    "id": "plan-kryzysu",
+    "title": "Zaplanowany kryzys",
+    "author": "Inni",
+    "speaker": "Grzegorz Bierecki",
+    "source": "senat-2026-12",
+    "context": "Bierecki tak ocenił budżet na 2027 r., powołując się na ryzyko przekroczenia progu 55% PKB. To sformułowanie senatora, a nie cytat z opinii Rady Fiskalnej.",
+    "quote": "ten budżet tak naprawdę planuje kryzys"
+  },
+  {
+    "id": "kelner",
+    "title": "Kelnerski numer",
+    "author": "Inni",
+    "speaker": "Grzegorz Bierecki",
+    "source": "senat-2026-12",
+    "context": "Senator relacjonował, że gdy pytał o finansowanie TVP i NFZ, odsyłano go do innych resortów. Tak skomentował obsługę swoich pytań na komisji budżetowej.",
+    "quote": "No, to taki kelnerski numer"
+  },
+  {
+    "id": "bankructwo-oczy",
+    "title": "Bankructwo zagląda w oczy",
+    "author": "Inni",
+    "speaker": "Zdzisław Pupa",
+    "source": "senat-2026-12",
+    "context": "W debacie o budżecie na 2027 r. senator użył tego obrazu, krytykując finansowanie kolejnych budżetów pożyczkami.",
+    "quote": "bankructwo rzeczywiście już zagląda nam w oczy"
+  },
+  {
+    "id": "rumunia",
+    "title": "Scenariusz rumuński",
+    "author": "Inni",
+    "speaker": "Małgorzata Krzywicka",
+    "source": "fitch-rumunia",
+    "context": "Według relacji Next.Gazeta.pl dyrektorka w Fitch Ratings nie wykluczyła, że presja na Polskę może wymusić nagłe cięcia i podwyżki podatków jak w Rumunii. To jeden z możliwych scenariuszy."
   }
 ];

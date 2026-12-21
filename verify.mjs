@@ -8,6 +8,7 @@ for(const m of motifs){assert(sources.some(s=>s.id===m.source),'Every motif must
 for(const b of bodies){assert(themes.includes(b.theme));if(b.motif)assert(motifs.some(m=>m.id===b.motif));}
 for(const s of sources){assert.equal(new URL(s.url).protocol,'https:');if(s.date)assert(s.date<='2026-12-21');}
 for(const s of sources){const words=motifs.filter(m=>m.source===s.id&&m.quote).flatMap(m=>m.quote.trim().split(/\s+/)).length;assert(words<=25,'Quoted words per source exceed limit: '+s.id);}
+for(const m of motifs)if(m.author==='Inni')assert(m.speaker?.trim(),'Missing speaker: '+m.id);
 assert.equal(motifs.find(m=>m.id==='kula-noga').author,'Inni');
 let count=0;
 for(const theme of themes)for(let level=0;level<3;level++){
