@@ -593,6 +593,55 @@ export const bodies = [
     "diagnosis": "Scenariusz grecki",
     "text": "Nawigacja fiskalna zna tylko jedną trasę: Ateny. Każde świadczenie traktuje jako kolejny zjazd z autostrady.",
     "motif": "mentzen-grecja"
+  },
+  {
+    "id": "b86",
+    "theme": "zywioly",
+    "diagnosis": "Żywioły i katastrofy",
+    "text": "Na klifie fiskalnym otwarto taras widokowy. Przy dobrej pogodzie widać stąd drugą Grecję.",
+    "motif": "jankowiak-klif"
+  },
+  {
+    "id": "b87",
+    "theme": "transport",
+    "diagnosis": "Motoryzacja i transport",
+    "text": "Autobus zawisł nad klifem fiskalnym. Kierowca prosi, żeby przyszłe pokolenia przeszły na tył i robiły za przeciwwagę.",
+    "motif": "jankowiak-klif"
+  },
+  {
+    "id": "b88",
+    "theme": "zywioly",
+    "diagnosis": "Żywioły i katastrofy",
+    "text": "Od klifu fiskalnego dzielą nas już tylko dwa lata. Rok temu też dzieliły nas dwa lata. Tak działa stabilizacja.",
+    "motif": "jankowiak-klif"
+  },
+  {
+    "id": "b89",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "KPO zjedzono do ostatniego okruszka. Kelner pyta, czy rachunek podzielić na pokolenia.",
+    "motif": "jankowiak-kpo"
+  },
+  {
+    "id": "b90",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "Budżet przypomina obite jabłko. Po odkrojeniu wydatków sztywnych ministrowi została naklejka.",
+    "motif": "jankowiak-jablko"
+  },
+  {
+    "id": "b91",
+    "theme": "grecja",
+    "diagnosis": "Scenariusz grecki",
+    "text": "Uniknęliśmy greckiego scenariusza. Przetarg na bolesne cięcia wygrała Hiszpania.",
+    "motif": "jankowiak-grecja"
+  },
+  {
+    "id": "b92",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "Pesymista twierdzi, że gorzej już być nie może. Optymista z ministerstwa otwiera załącznik nr 2.",
+    "motif": "jankowiak-optymista"
   }
 ];
 export const intros = [

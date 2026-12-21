@@ -52,3 +52,9 @@ Dodano 13 źródłowych motywów i 13 autorskich scenek: katalog ma teraz 61 mot
 Dodano osobny filtr Mentzena i właściwe autorstwo inspiracji. Liczby w opisie metodologii są obliczane z katalogu. Test 4200 losowań przeszedł; sprawdza również poprawność powiązań z analizą krytyczną i łączny limit cytatów. Pełnego testu renderowanego dla tej nieopublikowanej zmiany nie wykonano.
 
 Dodano instrukcję współpracy i CODEOWNERS wskazujące Maciorex. Zmiany pozostają w pull requeście; nie są opublikowane na publicznej stronie przed decyzją właściciela.
+
+## Klif fiskalny — 21 grudnia 2026
+
+Dodano pięć kart i siedem scenek. W Node 22 test projektu przeszedł 4200 losowań. Dodatkowo sprawdzono wszystkie 17 664 kombinacje pod kątem unikalności i powiązania nowych scenek z kartami. Pliki HTML w `docs` i `dist` są identyczne.
+
+W lokalnym podglądzie w Brave filtr Janusza Jankowiaka pokazał pięć kart. Wyszukanie „przeżuto” zawęziło wyniki do jednej karty z odnośnikiem do „Rzeczpospolitej”. Z wylosowanej scenki z tarasem widokowym można przejść do karty „Klif fiskalny”. Archiwum zachowuje też osobną kartę „Klif zadłużenia” Dudka.
