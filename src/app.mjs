@@ -22,7 +22,7 @@ for(const text of [
   'Mentzen: wystąpienia z 2023 i 2025 roku sprawdzono w urzędowych stenogramach. Tekst z 8 października 2026 pochodzi z transkrypcji opublikowanej przez Konfederację. Udokumentowanie metafory nie potwierdza wyliczeń ani zarzutów mówcy. Teza „bankructwo albo likwidacja socjalu” jest jego politycznym zawężeniem wyboru, nie dowodem braku innych wariantów. Analiza OKO.press wskazuje ograniczenia analogii greckiej; dotyczy wywiadu ze stycznia 2026.'
 ])method.append(node('p','',text));
 archive.append(method);$('archive-content').append(archive);
-function authorName(m){if(m.author==='Balcerowicz')return 'Leszek Balcerowicz';if(m.author==='Dudek')return 'dr Sławomir Dudek';if(m.author==='Mentzen')return 'Sławomir Mentzen';if(m.author==='Jankowiak')return 'Janusz Jankowiak';return m.source==='kula'?'Jacek Rostowski':'Mateusz Morawiecki';}
+function authorName(m){if(m.author==='Balcerowicz')return 'Leszek Balcerowicz';if(m.author==='Dudek')return 'dr Sławomir Dudek';if(m.author==='Mentzen')return 'Sławomir Mentzen';if(m.author==='Jankowiak')return 'Janusz Jankowiak';return m.speaker;}
 function renderArchive(){
   const term=search.value.trim().toLocaleLowerCase('pl');
   const items=motifs.filter(m=>(author.value==='all'||m.author===author.value)&&[m.title,m.quote,m.context,authorName(m),sourceById.get(m.source).publisher].join(' ').toLocaleLowerCase('pl').includes(term));

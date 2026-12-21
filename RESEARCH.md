@@ -6,7 +6,7 @@ Stan na 21 grudnia 2026. Celem jest udokumentowanie retorycznych obrazów, a nie
 
 Przeszukano prasę ekonomiczną, transkrypcje radiowe, teksty FOR i IFP oraz relacje SGH. Weryfikacja obejmowała rozpoznanie rzeczywistego mówcy, odczyt kontekstu i sprawdzenie daty w publikacji. Same wyniki wyszukiwania, komentarze czytelników i nagłówki bez potwierdzającej treści nie wystarczały do przypisania cytatu.
 
-Korpus: **27 publikacji, 66 motywów i analogii** (26 źródeł motywów i jedna dodatkowa analiza krytyczna), obejmujące lata 2003–2026. To katalog użytecznych inspiracji, nie kompletny korpus wszystkich wystąpień. Rozwinięcia jednej analogii (np. samochód: opony, poduszki, warunki jazdy) są osobnymi motywami do generatora, a nie niezależnymi ostrzeżeniami. Powtórzenie metafory u innego autora ma osobną kartę z autorstwem; nie oznacza niezależnego zjawiska ani dowodu trafności prognozy.
+Korpus: **29 publikacji, 71 motywów i analogii** (28 źródeł motywów i jedna dodatkowa analiza krytyczna), obejmujące lata 2003–2026. To katalog użytecznych inspiracji, nie kompletny korpus wszystkich wystąpień. Rozwinięcia jednej analogii (np. samochód: opony, poduszki, warunki jazdy) są osobnymi motywami do generatora, a nie niezależnymi ostrzeżeniami. Powtórzenie metafory u innego autora ma osobną kartę z autorstwem; nie oznacza niezależnego zjawiska ani dowodu trafności prognozy.
 
 Dokładne krótkie cytaty w aplikacji oznaczono etykietą „KRÓTKI CYTAT”. Pozostałe karty to nasze omówienia. Daty nieustalone pozostawiono puste; nie zastąpiono ich zgadywanym rokiem. Przy Polskim Radiu z lutego 2012 podano widoczną datę aktualizacji.
 
@@ -174,7 +174,7 @@ Motywy: Lawina kosztów obsługi długu.
 
 ## Warstwa autorska
 
-92 scenki napisano od początku dla tego projektu. Wstępy i puenty tworzą trzy tony: spokojny niepokój, rozmowa telewizyjna, pełna apokalipsa. Hasła nie są stylizowane na autoryzowane wypowiedzi konkretnych osób, nie zawierają ich podpisów i nie mają statusu cytatu. Każde skopiowanie dodaje wyjaśnienie, że tekst jest wymyślony.
+100 scenek napisano od początku dla tego projektu. Wstępy i puenty tworzą trzy tony: spokojny niepokój, rozmowa telewizyjna, pełna apokalipsa. Hasła nie są stylizowane na autoryzowane wypowiedzi konkretnych osób, nie zawierają ich podpisów i nie mają statusu cytatu. Każde skopiowanie dodaje wyjaśnienie, że tekst jest wymyślony.
 
 Projekt korzysta wyłącznie z danych przygotowanych w researchu. Nie używa modelu ani płatnego API w czasie działania. Rozszerzenie katalogu wymaga świadomej edycji źródeł i ponownej publikacji.
 
@@ -213,3 +213,9 @@ Tekst polemizuje z wywiadem Mentzena u Żurnalisty, nie z sejmowym wystąpieniem
 Klif fiskalny na przełomie 2028 i 2029 r. to prognoza opisana przez redakcję. Zachowujemy osobno wcześniejszy klif zadłużenia Dudka. W tekście Jankowiak przywołuje zarówno Grecję, jak i Hiszpanię w kontekście wymuszonych cięć. Obie karty są omówieniami.
 
 Trzy cytaty dotyczą wygasania impulsu z KPO, ograniczonego pola manewru ministra finansów i definicji optymisty. Siedem scenek w generatorze to autorskie żarty.
+
+## Ruletka, kelner i Bukareszt — grudzień 2026
+
+W [stenogramie Senatu z 16 grudnia](https://www.senat.gov.pl/prace/posiedzenia/przebieg,673,1.html) Grzegorz Bierecki porównuje założenia budżetu do zakładu w ruletce, mówi o planowaniu kryzysu i o odsyłaniu z pytaniami do innych resortów. Zdzisław Pupa w tej samej debacie mówi o bankructwie zaglądającym w oczy. Cztery krótkie cytaty z obu wystąpień liczymy łącznie dla całego stenogramu.
+
+[Relacja Next.Gazeta.pl z 17 grudnia](https://next.gazeta.pl/next/7,151003,33185222,dziura-w-budzecie-mniejsza-niz-w-planie-ale-agencje-bija-na.html) omawia wypowiedź Małgorzaty Krzywickiej z Fitch Ratings. Rumuński scenariusz oznacza tu ryzyko nagłego zacieśnienia polityki fiskalnej. Karta jest omówieniem. Osiem nowych scenek to autorskie żarty.

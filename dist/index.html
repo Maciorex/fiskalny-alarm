@@ -228,6 +228,22 @@
     "date": "2026-12-21",
     "url": "https://www.rp.pl/gospodarka/art45665801-jankowiak-likwidacja-13-i-14-emerytury-i-koniec-przywilejow-bez-tego-czeka-nas-grecki-scenariusz",
     "type": "Omówienie rozmowy Janusza Jankowiaka z „Gazetą Wyborczą”"
+  },
+  {
+    "id": "senat-2026-12",
+    "title": "71. posiedzenie Senatu RP XI kadencji, dzień pierwszy — debata nad budżetem na 2027 r.",
+    "publisher": "Senat RP",
+    "date": "2026-12-16",
+    "url": "https://www.senat.gov.pl/prace/posiedzenia/przebieg,673,1.html",
+    "type": "Stenogram posiedzenia Senatu"
+  },
+  {
+    "id": "fitch-rumunia",
+    "title": "Dziura w budżecie mniejsza niż w planie, ale agencje biją na alarm. Polsce grozi „scenariusz rumuński”?",
+    "publisher": "Next.Gazeta.pl",
+    "date": "2026-12-17",
+    "url": "https://next.gazeta.pl/next/7,151003,33185222,dziura-w-budzecie-mniejsza-niz-w-planie-ale-agencje-bija-na.html",
+    "type": "Relacja z debaty Europejskiego Kongresu Gospodarczego"
   }
 ];
 const motifs = [
@@ -553,6 +569,7 @@ const motifs = [
     "id": "bomba-rozbrojona",
     "title": "Tykająca, ale rozbrojona bomba",
     "author": "Inni",
+    "speaker": "Mateusz Morawiecki",
     "source": "bomba",
     "context": "Mateusz Morawiecki opisywał tak wysokie zadłużenie części krajów Europy. W tym materiale jednocześnie zapewniał o kontroli nad polskim długiem.",
     "quote": "tykająca, choć rozbrojona obecnie bomba"
@@ -561,6 +578,7 @@ const motifs = [
     "id": "kula-noga",
     "title": "Kula u nogi",
     "author": "Inni",
+    "speaker": "Jacek Rostowski",
     "source": "kula",
     "context": "W debacie o OFE tego obrazu użył Jacek Rostowski. Sam fakt obecności Balcerowicza w rozmowie nie czyni go autorem.",
     "quote": "ciąży jak kula u nogi"
@@ -718,6 +736,50 @@ const motifs = [
     "source": "jankowiak-2026",
     "context": "Na koniec rozmowy o możliwych oszczędnościach i szansach na porozumienie partii Jankowiak podaje własną definicję optymisty.",
     "quote": "Optymista to jest ktoś, kto mówi, że zawsze może być gorzej"
+  },
+  {
+    "id": "ruletka",
+    "title": "Budżetowa ruletka",
+    "author": "Inni",
+    "speaker": "Grzegorz Bierecki",
+    "source": "senat-2026-12",
+    "context": "Zdaniem senatora tylko jeden z rozważanych wariantów pozwoliłby w 2027 r. uniknąć przekroczenia progu zadłużenia. Porównał ten zakład do postawienia wszystkiego na jeden numer.",
+    "quote": "ten jeden slot w tej ruletce"
+  },
+  {
+    "id": "plan-kryzysu",
+    "title": "Zaplanowany kryzys",
+    "author": "Inni",
+    "speaker": "Grzegorz Bierecki",
+    "source": "senat-2026-12",
+    "context": "Bierecki tak ocenił budżet na 2027 r., powołując się na ryzyko przekroczenia progu 55% PKB. To sformułowanie senatora, a nie cytat z opinii Rady Fiskalnej.",
+    "quote": "ten budżet tak naprawdę planuje kryzys"
+  },
+  {
+    "id": "kelner",
+    "title": "Kelnerski numer",
+    "author": "Inni",
+    "speaker": "Grzegorz Bierecki",
+    "source": "senat-2026-12",
+    "context": "Senator relacjonował, że gdy pytał o finansowanie TVP i NFZ, odsyłano go do innych resortów. Tak skomentował obsługę swoich pytań na komisji budżetowej.",
+    "quote": "No, to taki kelnerski numer"
+  },
+  {
+    "id": "bankructwo-oczy",
+    "title": "Bankructwo zagląda w oczy",
+    "author": "Inni",
+    "speaker": "Zdzisław Pupa",
+    "source": "senat-2026-12",
+    "context": "W debacie o budżecie na 2027 r. senator użył tego obrazu, krytykując finansowanie kolejnych budżetów pożyczkami.",
+    "quote": "bankructwo rzeczywiście już zagląda nam w oczy"
+  },
+  {
+    "id": "rumunia",
+    "title": "Scenariusz rumuński",
+    "author": "Inni",
+    "speaker": "Małgorzata Krzywicka",
+    "source": "fitch-rumunia",
+    "context": "Według relacji Next.Gazeta.pl dyrektorka w Fitch Ratings nie wykluczyła, że presja na Polskę może wymusić nagłe cięcia i podwyżki podatków jak w Rumunii. To jeden z możliwych scenariuszy."
   }
 ];
 
@@ -1365,6 +1427,62 @@ const bodies = [
     "diagnosis": "Budżetologia stosowana",
     "text": "Pesymista twierdzi, że gorzej już być nie może. Optymista z ministerstwa otwiera załącznik nr 2.",
     "motif": "jankowiak-optymista"
+  },
+  {
+    "id": "b93",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "W budżetowej ruletce minister postawił wszystko na wzrost. Wypadło zero. Rzecznik podkreśla, że wynik jest nieujemny.",
+    "motif": "ruletka"
+  },
+  {
+    "id": "b94",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "Kryzys miał wybuchnąć dopiero w przyszłym kwartale. To pierwsza od lat inwestycja publiczna oddana przed terminem.",
+    "motif": "plan-kryzysu"
+  },
+  {
+    "id": "b95",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "Poprosiłem o rachunek za ostatnią kadencję. Kelner powiedział, że to nie jego stolik. Obsługuje go już trzeci rząd.",
+    "motif": "kelner"
+  },
+  {
+    "id": "b96",
+    "theme": "medycyna",
+    "diagnosis": "Oddział intensywnej ekonomii",
+    "text": "Bankructwo zajrzało nam w oczy. Okulista pyta, czy teraz widać lepiej, czy po zmianie metodologii.",
+    "motif": "bankructwo-oczy"
+  },
+  {
+    "id": "b97",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "Bankructwo zajrzało nam w oczy. Telefon się odblokował.",
+    "motif": "bankructwo-oczy"
+  },
+  {
+    "id": "b98",
+    "theme": "transport",
+    "diagnosis": "Motoryzacja i transport",
+    "text": "Pociąg do drugiej Grecji pojedzie dziś przez Bukareszt. Prosimy nie wysiadać w trakcie zaciskania pasa.",
+    "motif": "rumunia"
+  },
+  {
+    "id": "b99",
+    "theme": "budzet",
+    "diagnosis": "Budżetologia stosowana",
+    "text": "W scenariuszu rumuńskim pas zaciska się po wyborach. Przed wyborami dorabia się w nim dwie dziurki.",
+    "motif": "rumunia"
+  },
+  {
+    "id": "b100",
+    "theme": "grecja",
+    "diagnosis": "Scenariusz grecki",
+    "text": "Odwołano drugą Grecję. Pasażerom przysługuje lot do Bukaresztu albo zwrot pieniędzy w obligacjach.",
+    "motif": "rumunia"
   }
 ];
 const intros = [
@@ -1466,7 +1584,7 @@ for(const text of [
   'Mentzen: wystąpienia z 2023 i 2025 roku sprawdzono w urzędowych stenogramach. Tekst z 8 października 2026 pochodzi z transkrypcji opublikowanej przez Konfederację. Udokumentowanie metafory nie potwierdza wyliczeń ani zarzutów mówcy. Teza „bankructwo albo likwidacja socjalu” jest jego politycznym zawężeniem wyboru, nie dowodem braku innych wariantów. Analiza OKO.press wskazuje ograniczenia analogii greckiej; dotyczy wywiadu ze stycznia 2026.'
 ])method.append(node('p','',text));
 archive.append(method);$('archive-content').append(archive);
-function authorName(m){if(m.author==='Balcerowicz')return 'Leszek Balcerowicz';if(m.author==='Dudek')return 'dr Sławomir Dudek';if(m.author==='Mentzen')return 'Sławomir Mentzen';if(m.author==='Jankowiak')return 'Janusz Jankowiak';return m.source==='kula'?'Jacek Rostowski':'Mateusz Morawiecki';}
+function authorName(m){if(m.author==='Balcerowicz')return 'Leszek Balcerowicz';if(m.author==='Dudek')return 'dr Sławomir Dudek';if(m.author==='Mentzen')return 'Sławomir Mentzen';if(m.author==='Jankowiak')return 'Janusz Jankowiak';return m.speaker;}
 function renderArchive(){
   const term=search.value.trim().toLocaleLowerCase('pl');
   const items=motifs.filter(m=>(author.value==='all'||m.author===author.value)&&[m.title,m.quote,m.context,authorName(m),sourceById.get(m.source).publisher].join(' ').toLocaleLowerCase('pl').includes(term));
@@ -1551,7 +1669,7 @@ if(document.modelContext?.registerTool){
 <button class="generate" id="generate"><span aria-hidden="true">⟳</span> Wygeneruj alarm</button><button class="randomize" id="randomize"><span aria-hidden="true">⚄</span> Losowe ustawienia</button><p class="random-hint">Losuje kierunek, dramatyzm i nowy alarm.</p><p class="keyboard-hint"><kbd>Spacja</kbd> losuje kolejny komunikat</p></aside>
 <article class="bulletin" aria-label="Wygenerowany komunikat"><div class="bulletin-top"><span class="status-tag">SATYRA / TEKST WYMYŚLONY</span><span id="serial">KOMUNIKAT 001</span></div><div class="quote-wrap"><span class="quote-mark" aria-hidden="true">„</span><p id="result" class="result" aria-live="polite" aria-atomic="true">Polskie finanse to Titanic, na którym orkiestra gra na raty. Góra lodowa nie przyjmuje płatności odroczonych.</p></div><div class="bulletin-bottom"><div><span class="eyebrow">DIAGNOZA GENERATORA</span><p id="diagnosis">Katastrofa morska</p></div><button id="copy" class="copy-button">Kopiuj komunikat</button></div><div id="inspiration" class="inspiration"></div></article>
 </div><div class="history-bar"><div><span class="eyebrow">OSTRZEŻENIA Z TEJ SESJI · OSTATNIE 100</span><span id="history-count">1 / 1</span></div><div><button id="previous" aria-label="Poprzedni komunikat" disabled>Poprzedni</button><button id="next" aria-label="Następny komunikat" disabled>Następny</button></div></div>
-<div class="research-strip"><p><strong id="motif-count">66</strong> motywów ze źródłami</p><p><strong id="source-count">27</strong> publikacji w archiwum</p><button id="browse">Zobacz, co naprawdę padło</button></div>
+<div class="research-strip"><p><strong id="motif-count">71</strong> motywów ze źródłami</p><p><strong id="source-count">29</strong> publikacji w archiwum</p><button id="browse">Zobacz, co naprawdę padło</button></div>
 </section>
 <section id="archive-view" hidden aria-labelledby="archive-heading"><div class="archive-heading"><p class="eyebrow">ARCHIWUM PRAWDZIWYCH INSPIRACJI</p><h1 id="archive-heading">Życie pisze<br><span>najlepsze alarmy.</span></h1><p>Sprawdzone motywy, krótkie cytaty i kontekst. Każdy z linkiem do publikacji.</p></div><div id="archive-content"></div></section>
 </main>
